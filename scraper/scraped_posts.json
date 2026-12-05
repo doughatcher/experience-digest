@@ -928,6 +928,7 @@
     "nist-cve-2026-119018",
     "nist-cve-2026-119019",
     "nist-cve-2026-119021",
+    "nist-cve-2026-119579",
     "nist-cve-2026-121357",
     "nist-cve-2026-121358",
     "nist-cve-2026-121359",
@@ -951,6 +952,7 @@
     "nist-cve-2026-122358",
     "nist-cve-2026-122361",
     "nist-cve-2026-122364",
+    "nist-cve-2026-122367",
     "nist-cve-2026-122368",
     "nist-cve-2026-122370",
     "nist-cve-2026-122385",
@@ -972,6 +974,7 @@
     "nist-cve-2026-122462",
     "nist-cve-2026-122463",
     "nist-cve-2026-122472",
+    "nist-cve-2026-122500",
     "nist-cve-2026-122502",
     "nist-cve-2026-123219",
     "nist-cve-2026-123220",
@@ -982,11 +985,13 @@
     "nist-cve-2026-123225",
     "nist-cve-2026-123226",
     "nist-cve-2026-123228",
+    "nist-cve-2026-123229",
     "nist-cve-2026-123230",
     "nist-cve-2026-123231",
     "nist-cve-2026-123233",
     "nist-cve-2026-123236",
     "nist-cve-2026-123237",
+    "nist-cve-2026-123240",
     "nist-cve-2026-123241",
     "nist-cve-2026-123242",
     "nist-cve-2026-123243",
@@ -1477,6 +1482,6 @@
     "vendors-defeat-magento-security-patch-simple-check",
     "virustotal-sansec"
   ],
-  "last_updated": "2026-12-04T21:08:21.945301",
-  "total_count": 1476
+  "last_updated": "2026-12-05T08:20:47.507741",
+  "total_count": 1481
 }
